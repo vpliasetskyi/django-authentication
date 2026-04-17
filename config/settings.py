@@ -119,4 +119,4 @@ STATIC_URL = 'static/'
 
 #login path
 
-LOGIN_URL = '/accounts'
+LOGIN_URL = 'login'
